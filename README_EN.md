@@ -1,3 +1,6 @@
+> ## ⏸️ Support and development are suspended
+> I am no longer working on TITAN. Support and further development of the project are suspended.
+
 # 🛡️ TITAN | PS5 Homebrew Manager
 
 [Русский](README.md) · **English**
