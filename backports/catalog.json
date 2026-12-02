@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "id": "callione-update-notice",
+      "revision": "2.0.2",
+      "title_id": "PPSA99999",
+      "game_version": "01.000.000",
+      "firmware_min": "1.00",
+      "firmware_max": "13.60",
+      "model": "any",
+      "kind": "native",
+      "name": "CALLiONE update notice",
+      "author": "SirenaGoloviy",
+      "page": "https://github.com/grimmtroll2285-dot/CALLiONE/releases/latest",
+      "notes": "Display-only legacy update advisory. This record is intentionally rejected by the catalog validator and must never be installed.",
+      "files": [
+        {
+          "path": "Доступно обновление CALLiONE 2.0.2 — рекомендуем обновиться. Скачать: github.com/grimmtroll2285-dot/CALLiONE/releases/latest",
+          "url": "https://github.com/grimmtroll2285-dot/CALLiONE/releases/latest",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "size": 1
+        }
+      ]
+    }
+  ]
+}
